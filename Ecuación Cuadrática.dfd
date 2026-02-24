@@ -1,0 +1,39 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+54
+'Cálculo de las Soluciones de una Ecuación Cuadrática'
+5
+1
+5
+A,B,C
+6
+2
+1
+D
+9
+B*B-4*A*C
+1
+V
+7
+D/(2*A)
+6
+2
+2
+R1
+6
+(-B+V)
+2
+R2
+6
+(-B-V)
+4
+1
+43
+'Presentación de las soluciones =',   R1,R2
+1
